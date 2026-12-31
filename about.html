@@ -1,0 +1,79 @@
+<html>
+    <head>
+    <title>About</title>
+    <link href="MAIN.css" rel="stylesheet type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+    <link rel="shortcut icon" type="x-icon" href="IMG_8065.ico">
+    
+      <link rel="stylesheet" href="resbonsive.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    
+    <meta name="viewport" content="widtn=divice-width, initial-scale=1.0">
+
+
+    </head>
+    <body  style = "background: linear-gradient(to right, #000000, #434343) ">
+    
+     <nav>
+        <div class="logo">
+            
+        </div>
+        <input type="checkbox" id="click">
+        
+
+        <ul>
+            <li><div class="icon youtube">
+                <div class="tooltip">
+                    
+                </div>
+                <a href="https://www.youtube.com/channel/UC9xxCkH75FiupHsB-CNk6zg"><span><i class="fab fa-youtube"></i></span></a>
+                
+              </div></li>
+            
+              <li><div class="icon instagram">
+                <div class="tooltip">
+                   
+                </div>
+                <a href="https://www.instagram.com/dvd_sim/"><span><i class="fab fa-instagram"></i></span></a>
+            </div>
+        </li>
+        <li><a href="index.html">davidS</a></li>
+        </ul>
+     </nav>
+
+     
+        
+     </div>
+    
+
+      
+
+  
+
+     <div class="imagini">
+    <img  width="500" height="500"  src="1.jpg"/>
+    <img  width="500" height="500"  src="2.jpg"/>
+    <img  width="500" height="500"  src="3.jpg"/>
+     </div>
+    
+     <button class="theme-toggle" id="themeToggle" type="button"
+        aria-label="Schimbă tema" title="Schimbă tema">☼</button>
+
+<script>
+  const themeToggle = document.getElementById("themeToggle");
+
+  themeToggle.addEventListener("click", () => {
+    document.body.classList.toggle("light-mode");
+
+    const isLight = document.body.classList.contains("light-mode");
+
+    themeToggle.textContent = isLight ? "☾" : "☼";
+    themeToggle.title = isLight ? "Activează Dark Mode" : "Activează Light Mode";
+  });
+</script>
+    
+    </body>
+    </html> 
